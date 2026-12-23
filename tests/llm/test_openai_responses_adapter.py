@@ -8,10 +8,10 @@ from typing import Any
 
 import pytest
 
-from src.llm.errors import ProviderError
+from src.llm.contracts.errors import ProviderError
+from src.llm.contracts.provider_registry import ModelTarget
+from src.llm.contracts.stream import Done, StreamRequest, TextDelta, ToolCallDelta, Usage
 from src.llm.protocols.openai_responses import OpenAIResponsesAdapter
-from src.llm.provider_registry import ModelTarget
-from src.llm.stream import Done, StreamRequest, TextDelta, ToolCallDelta, Usage
 
 TARGET = ModelTarget(
     provider="openai",

@@ -22,17 +22,30 @@ import json
 import time
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, replace
-from typing import Any, Literal, Protocol, cast
+from typing import Any, Protocol, cast
 
 from jsonschema import SchemaError, ValidationError
 from jsonschema import validate as jsonschema_validate
 
 from src.core.agent_events import AgentEvent, EventSink, ToolExecutionEnd, ToolExecutionStart
+from src.core.observation import Observation, ObservationStatus
 from src.core.plugin_host import CapabilityKind, PluginHost
 from src.core.turn_hooks import TurnHookProvider
 
-ObservationStatus = Literal["success", "denied", "error"]
-"""Observation 的真实状态：success 执行成功 / denied 被 hook 阻止 / error 校验、执行或 hook 故障。"""
+__all__ = [
+    "AfterToolCall",
+    "AfterToolCallHook",
+    "BeforeToolCall",
+    "BeforeToolCallHook",
+    "HookDecision",
+    "HookProvider",
+    "Observation",
+    "ObservationStatus",
+    "ToolCall",
+    "ToolPipeline",
+    "ToolProvider",
+    "ToolRequest",
+]
 
 
 @dataclass(frozen=True)
@@ -51,25 +64,6 @@ class ToolCall:
     tool_call_id: str
     name: str
     arguments: Mapping[str, Any]
-
-
-@dataclass(frozen=True)
-class Observation:
-    """一次工具执行的结果记录（CONTEXT 术语：Observation）。
-
-    content 是给模型看的结果文本，error 是给 UI 与日志的诊断；status 见 ObservationStatus。
-    terminate 是工具的停止请求（结果信封 ``{"terminate": true}`` 或 afterToolCall 改写设置）：
-    一个批次全部 terminate 才停循环（pi 语义，引擎裁决）。
-    """
-
-    tool_call_id: str
-    name: str
-    arguments: Mapping[str, Any]
-    content: str
-    status: ObservationStatus
-    error: str | None = None
-    duration_ms: float = 0.0
-    terminate: bool = False
 
 
 @dataclass(frozen=True)

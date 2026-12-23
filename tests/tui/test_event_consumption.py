@@ -9,7 +9,7 @@ from pathlib import Path
 from src.core.agent_events import MessageEnd, MessageStart, MessageUpdate, ToolExecutionEnd, ToolExecutionStart
 from src.core.engine import RunResult
 from src.core.tool_pipeline import Observation
-from src.llm.stream import TextDelta
+from src.llm.contracts.stream import TextDelta
 from src.tui.app import IntelliAgentApp
 from src.tui.message_stream import MessageStream
 from src.tui.message_view import MessageView

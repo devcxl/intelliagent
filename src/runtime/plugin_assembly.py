@@ -26,11 +26,11 @@ from src.core.plugin_host import (
     resolve_plugin,
 )
 from src.llm.client import ProviderClient
+from src.llm.contracts.provider_registry import ModelRegistry, ModelSettings, ProviderSettings
+from src.llm.contracts.stream import LLMClient
 from src.llm.protocols.anthropic_messages import AnthropicMessagesAdapter
 from src.llm.protocols.openai_chat import OpenAIChatAdapter
 from src.llm.protocols.openai_responses import OpenAIResponsesAdapter
-from src.llm.provider_registry import ModelRegistry, ModelSettings, ProviderSettings
-from src.llm.stream import LLMClient
 from src.plugins.basic_tools import BasicToolsPlugin
 from src.plugins.mcp import PLUGIN_NAME as MCP_PLUGIN_NAME
 from src.plugins.mcp import McpConnector, McpPlugin, McpPluginConfig, McpPluginError

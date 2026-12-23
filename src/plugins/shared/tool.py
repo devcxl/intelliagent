@@ -6,7 +6,7 @@ from collections.abc import Awaitable, Callable, Mapping
 from dataclasses import dataclass
 from typing import Any
 
-from src.plugins.basic_tools.result import tool_error
+from src.plugins.shared.result import tool_error
 
 Handler = Callable[..., Awaitable[str]]
 

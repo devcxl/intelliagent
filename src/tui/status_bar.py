@@ -9,7 +9,7 @@ from pathlib import Path
 from textual.timer import Timer
 from textual.widgets import Static
 
-from src.llm.stream import Usage
+from src.llm.contracts.stream import Usage
 
 TOKEN_SEGMENT_PREFIX = "本轮 tok"
 

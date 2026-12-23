@@ -14,8 +14,8 @@ from openai import (
     RateLimitError,
 )
 
-from src.llm.errors import ProviderError
-from src.llm.provider_registry import ModelTarget
+from src.llm.contracts.errors import ProviderError
+from src.llm.contracts.provider_registry import ModelTarget
 
 CALL_EXCEPTIONS: tuple[type[BaseException], ...] = (OpenAIError, TimeoutError, ConnectionError)
 

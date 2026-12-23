@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from src.plugins.basic_tools.result import tool_error
+from src.plugins.shared.result import tool_error
 from src.utils.path_policy import PathPolicy, resolve_workspace_root
 
 

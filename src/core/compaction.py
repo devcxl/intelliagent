@@ -36,7 +36,7 @@ from src.core.turn_hooks import (
     PrepareRequestHook,
     RequestContext,
 )
-from src.llm.stream import (
+from src.llm.contracts.stream import (
     ChatMessage,
     Done,
     LLMClient,

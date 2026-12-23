@@ -16,12 +16,10 @@ from __future__ import annotations
 
 from collections.abc import Iterable, Iterator, Mapping
 from dataclasses import dataclass
-from typing import TYPE_CHECKING, Any, Literal, Protocol
+from typing import Any, Literal, Protocol
 
-from src.llm.stream import Done, Error, LLMEvent, StopReason, TextDelta, ToolCallDelta, Usage
-
-if TYPE_CHECKING:
-    from src.core.tool_pipeline import Observation
+from src.core.observation import Observation
+from src.llm.contracts.stream import Done, Error, LLMEvent, StopReason, TextDelta, ToolCallDelta, Usage
 
 MessageDelta = TextDelta | ToolCallDelta | Error
 """message_update 携带的流式增量：文本增量、工具调用增量或错误通知（Done 收尾，不进增量）。"""
@@ -141,7 +139,7 @@ def message_events(message_id: str, stream: Iterable[LLMEvent], *, role: str = "
     """把一条 LLM 流适配为 message_* 事件族。
 
     适配规则：MessageStart → 逐个增量的 MessageUpdate → 携带 stop_reason 与 Done.usage 的 MessageEnd。
-    流必须以 Done 收尾（src.llm.stream 契约）；缺失 Done 属于适配器或 LLM 客户端违约，抛 ValueError。
+    流必须以 Done 收尾（src.llm.contracts.stream 契约）；缺失 Done 属于适配器或 LLM 客户端违约，抛 ValueError。
 
     Args:
         message_id: 消息标识，三种事件共享。

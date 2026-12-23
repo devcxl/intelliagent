@@ -9,9 +9,9 @@ from typing import Any
 import pytest
 
 from src.llm.client import ProviderClient
-from src.llm.errors import ProviderError
-from src.llm.provider_registry import ModelRegistry, ModelSettings, ModelTarget, ProviderSettings
-from src.llm.stream import Done, Error, LLMEvent, StreamRequest, TextDelta, ToolCallDelta, Usage
+from src.llm.contracts.errors import ProviderError
+from src.llm.contracts.provider_registry import ModelRegistry, ModelSettings, ModelTarget, ProviderSettings
+from src.llm.contracts.stream import Done, Error, LLMEvent, StreamRequest, TextDelta, ToolCallDelta, Usage
 
 
 class ScriptedAdapter:

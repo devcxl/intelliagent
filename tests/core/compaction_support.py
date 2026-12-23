@@ -5,7 +5,7 @@ from __future__ import annotations
 from typing import Any
 
 from src.core.compaction import Compactor, TokenCounter
-from src.llm.stream import ChatMessage, Done, LLMEvent, StopReason, TextDelta, ToolCallDelta, Usage
+from src.llm.contracts.stream import ChatMessage, Done, LLMEvent, StopReason, TextDelta, ToolCallDelta, Usage
 from src.plugins.storage import StorageStore
 from tests.core.engine_support import FakeLLM
 

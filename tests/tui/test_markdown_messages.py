@@ -6,7 +6,7 @@ from textual.color import Color
 from textual.widgets import Markdown, Static
 
 from src.core.agent_events import MessageEnd, MessageStart, MessageUpdate
-from src.llm.stream import TextDelta
+from src.llm.contracts.stream import TextDelta
 from src.tui.message_stream import MessageStream
 from src.tui.message_view import MessageView
 from tests.tui.conftest import make_app, submit

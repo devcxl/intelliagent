@@ -9,10 +9,9 @@ import threading
 from collections.abc import Callable, Iterator
 from typing import Any
 
-from src.llm.errors import ProviderError
-from src.llm.protocols.openai_common import CALL_EXCEPTIONS, build_client, close_quietly, provider_error
-from src.llm.provider_registry import ModelTarget
-from src.llm.stream import (
+from src.llm.contracts.errors import ProviderError
+from src.llm.contracts.provider_registry import ModelTarget
+from src.llm.contracts.stream import (
     Done,
     LLMEvent,
     StopReason,
@@ -22,6 +21,7 @@ from src.llm.stream import (
     Usage,
     abort_requested,
 )
+from src.llm.protocols.openai_common import CALL_EXCEPTIONS, build_client, close_quietly, provider_error
 
 _RETRYABLE_ERROR_CODES = frozenset(
     {"server_error", "rate_limit_exceeded", "overloaded_error", "api_error", "internal_error"}

@@ -12,7 +12,7 @@ import pytest
 from src.core.agent_events import AgentEnd, ToolExecutionEnd
 from src.core.tool_pipeline import AfterToolCallHook, Observation, ToolCall
 from src.core.turn_hooks import FinishDecision, FinishTurnHook, TurnResult
-from src.llm.stream import Done, Error, ToolCallDelta
+from src.llm.contracts.stream import Done, Error, ToolCallDelta
 from src.plugins.basic_tools import tool_error, tool_success
 from tests.core.engine_support import (
     FakeLLM,

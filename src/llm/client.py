@@ -13,10 +13,10 @@ import threading
 import time
 from collections.abc import Callable, Iterator, Mapping
 
-from src.llm.errors import ProviderError
+from src.llm.contracts.errors import ProviderError
+from src.llm.contracts.provider_registry import ModelRegistry, ModelTarget
+from src.llm.contracts.stream import Done, Error, LLMEvent, StreamRequest, Usage, abort_requested
 from src.llm.protocols.base import ProtocolAdapter
-from src.llm.provider_registry import ModelRegistry, ModelTarget
-from src.llm.stream import Done, Error, LLMEvent, StreamRequest, Usage, abort_requested
 
 
 class ProviderClient:

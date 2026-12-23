@@ -22,7 +22,7 @@ from uuid import uuid4
 
 from src.core.async_stream import iterate_in_thread
 from src.core.compaction_prompts import TITLE_PROMPT
-from src.llm.stream import ChatMessage, Done, LLMClient, StreamRequest, TextDelta
+from src.llm.contracts.stream import ChatMessage, Done, LLMClient, StreamRequest, TextDelta
 from src.plugins.storage import ENTRY_TYPE_CONVERSATION, ConversationRecord, StorageStore
 from src.plugins.storage.errors import StorageError
 

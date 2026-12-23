@@ -9,9 +9,8 @@ import threading
 from collections.abc import Callable, Iterator
 from typing import Any
 
-from src.llm.protocols.openai_common import CALL_EXCEPTIONS, build_client, close_quietly, provider_error
-from src.llm.provider_registry import ModelTarget
-from src.llm.stream import (
+from src.llm.contracts.provider_registry import ModelTarget
+from src.llm.contracts.stream import (
     Done,
     LLMEvent,
     StopReason,
@@ -21,6 +20,7 @@ from src.llm.stream import (
     Usage,
     abort_requested,
 )
+from src.llm.protocols.openai_common import CALL_EXCEPTIONS, build_client, close_quietly, provider_error
 
 _COMPLETE_FINISH_REASONS = frozenset({"stop", "tool_calls", "function_call"})
 

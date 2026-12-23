@@ -10,7 +10,7 @@ from textual.pilot import Pilot
 
 from src.core.agent_events import MessageStart, MessageUpdate, ToolExecutionEnd, ToolExecutionStart
 from src.core.tool_pipeline import Observation
-from src.llm.stream import TextDelta
+from src.llm.contracts.stream import TextDelta
 from src.tui.editor import PromptEditor
 from src.tui.message_stream import MessageStream
 from src.tui.message_view import MessageView

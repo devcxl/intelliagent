@@ -20,7 +20,7 @@ from src.core.agent_events import (
 )
 from src.core.tool_pipeline import Observation
 from src.headless.events import JsonLineSink, delta_to_dict, event_to_dict, observation_to_dict
-from src.llm.stream import Error, TextDelta, ToolCallDelta, Usage
+from src.llm.contracts.stream import Error, TextDelta, ToolCallDelta, Usage
 
 
 def test_boundary_events_serialize_with_event_type() -> None:

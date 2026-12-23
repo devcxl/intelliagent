@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from src.llm.stream import ToolCallDelta
+from src.llm.contracts.stream import ToolCallDelta
 
 
 class ToolCallBuilder:

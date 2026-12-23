@@ -27,7 +27,7 @@ from src.core.agent_events import (
     TurnStart,
 )
 from src.core.tool_pipeline import Observation
-from src.llm.stream import Error, TextDelta, ToolCallDelta, Usage
+from src.llm.contracts.stream import Error, TextDelta, ToolCallDelta, Usage
 
 
 def event_to_dict(event: AgentEvent) -> dict[str, Any]:
@@ -70,7 +70,7 @@ def event_to_dict(event: AgentEvent) -> dict[str, Any]:
 
 
 def delta_to_dict(delta: MessageDelta) -> dict[str, Any]:
-    """流式增量 → 映射；"kind" 取增量种类（与 src.llm.stream 的 kind 同名）。"""
+    """流式增量 → 映射；"kind" 取增量种类（与 src.llm.contracts.stream 的 kind 同名）。"""
     if isinstance(delta, TextDelta):
         return {"kind": "text_delta", "text": delta.text}
     if isinstance(delta, ToolCallDelta):

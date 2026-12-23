@@ -23,7 +23,7 @@ from src.core.agent_events import (
     ToolExecutionUpdate,
 )
 from src.core.tool_pipeline import Observation, ObservationStatus
-from src.llm.stream import Error, TextDelta, ToolCallDelta
+from src.llm.contracts.stream import Error, TextDelta, ToolCallDelta
 from src.tui.message_stream import MessageStream
 from src.tui.message_view import MessageView
 from src.tui.status_bar import StatusBar

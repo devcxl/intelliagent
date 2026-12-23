@@ -10,8 +10,8 @@ from typing import Any
 from src.plugins.basic_tools.offload import LineSplitter
 from src.plugins.basic_tools.paths import resolve_tool_path
 from src.plugins.basic_tools.procs import stream_process
-from src.plugins.basic_tools.result import MAX_RESULT_CHARS, tool_error, tool_success
-from src.plugins.basic_tools.tool import ToolSpec
+from src.plugins.shared.result import MAX_RESULT_CHARS, tool_error, tool_success
+from src.plugins.shared.tool import ToolSpec
 from src.utils.path_policy import PathPolicy
 
 MAX_MATCHES = 100

@@ -16,12 +16,10 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import TYPE_CHECKING, Literal, Protocol
+from typing import Literal, Protocol
 
-from src.llm.stream import ChatMessage, ToolSchema
-
-if TYPE_CHECKING:
-    from src.core.tool_pipeline import Observation
+from src.core.observation import Observation
+from src.llm.contracts.stream import ChatMessage, ToolSchema
 
 FinishDecision = Literal["continue"] | None
 """finishTurn 的裁决："continue" 要求再跑一轮；None 表示按常规判定收束。"""

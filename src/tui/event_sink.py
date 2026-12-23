@@ -26,7 +26,7 @@ from src.core.agent_events import (
     ToolExecutionUpdate,
 )
 from src.core.tool_pipeline import Observation
-from src.llm.stream import Usage
+from src.llm.contracts.stream import Usage
 
 
 class TuiTarget(Protocol):

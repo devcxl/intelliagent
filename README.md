@@ -10,14 +10,17 @@
 src/
 ├── core/         Engine（双层循环状态机）+ 插件宿主（PluginHost）+ 工具流水线 + 投影式压缩
 ├── plugins/      内置插件：basic_tools（read/write/bash/edit/grep）、mcp、skill、storage
-├── llm/          流协议、LLM 编排层（重试/abort/usage）与协议适配器
+├── llm/          contracts（流协议）、protocols（适配器）与编排层（重试/abort/usage）
 ├── config/       YAML 配置（intelliagent.yaml + {env:VAR} 插值）
+├── utils/        通用工具（路径策略）
 ├── runtime/      组合根（plugin_assembly：配置 → PluginHost → Engine）
 ├── tui/          Textual TUI（消息流 + 流式渲染 + 工具折叠）
 └── headless/     无头模式（CLI 任务进、JSON Lines 事件出）
 ```
 
 **核心数据流**：`TUI/Headless → Engine → LLM ProviderClient/Adapter → ToolPipeline → PluginHost(Capability) → Storage`
+
+包依赖图与分层约束见 `docs/architecture/package-dependency-graph.md`。
 
 **插件契约**（ADR 0007）：Manifest + Plugin Protocol，Entry Points 是第三方插件的唯一发现入口，内置插件走同一契约。能力类型：tool / hook / permission / storage——一个插件可注册多种能力。memory、permission 等由外部插件承载。
 

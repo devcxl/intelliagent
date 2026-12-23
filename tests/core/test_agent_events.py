@@ -17,7 +17,7 @@ from src.core.agent_events import (
     ToolExecutionUpdate,
     message_events,
 )
-from src.llm.stream import Done, Error, TextDelta, ToolCallDelta, Usage
+from src.llm.contracts.stream import Done, Error, TextDelta, ToolCallDelta, Usage
 
 
 class TestMessageEvents:

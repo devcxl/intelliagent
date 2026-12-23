@@ -9,8 +9,8 @@ import threading
 from collections.abc import Iterator
 from typing import Protocol
 
-from src.llm.provider_registry import ModelTarget
-from src.llm.stream import LLMEvent, StreamRequest
+from src.llm.contracts.provider_registry import ModelTarget
+from src.llm.contracts.stream import LLMEvent, StreamRequest
 
 
 class ProtocolAdapter(Protocol):

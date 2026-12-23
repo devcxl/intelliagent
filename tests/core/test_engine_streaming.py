@@ -9,7 +9,7 @@ from __future__ import annotations
 import asyncio
 
 from src.core.agent_events import MessageUpdate
-from src.llm.stream import TextDelta
+from src.llm.contracts.stream import TextDelta
 from tests.core.engine_support import BLOCK_TIMEOUT_SECONDS, BlockingLLM, RecordingSink, build_engine
 
 

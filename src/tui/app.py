@@ -26,7 +26,7 @@ from textual.worker import Worker
 from src.core.agent_events import EventSink, MessageDelta, RunOutcome
 from src.core.engine import RunResult
 from src.core.tool_pipeline import Observation
-from src.llm.stream import Usage
+from src.llm.contracts.stream import Usage
 from src.runtime.plugin_assembly import redact_secrets
 from src.runtime.session_view import SessionSummary
 from src.tui.editor import PromptEditor

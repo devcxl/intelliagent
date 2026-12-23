@@ -15,7 +15,7 @@ from src.core.agent_events import AgentEvent, EventSink
 from src.core.engine import Engine, tool_schemas
 from src.core.tool_pipeline import HookProvider, ToolPipeline, ToolProvider
 from src.core.turn_hooks import TurnHookProvider
-from src.llm.stream import (
+from src.llm.contracts.stream import (
     ChatMessage,
     Done,
     LLMEvent,

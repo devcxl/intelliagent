@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from src.plugins.basic_tools.result import tool_error, tool_success
-from src.plugins.basic_tools.tool import ToolSpec
+from src.plugins.shared.result import tool_error, tool_success
+from src.plugins.shared.tool import ToolSpec
 from src.plugins.skill.catalog import SkillCatalog
 
 MAX_BODY_CHARS = 50_000

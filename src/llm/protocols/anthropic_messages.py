@@ -22,9 +22,9 @@ from anthropic import (
     RetryableError,
 )
 
-from src.llm.errors import ProviderError
-from src.llm.provider_registry import ModelTarget
-from src.llm.stream import (
+from src.llm.contracts.errors import ProviderError
+from src.llm.contracts.provider_registry import ModelTarget
+from src.llm.contracts.stream import (
     Done,
     LLMEvent,
     StopReason,

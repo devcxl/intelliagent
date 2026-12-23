@@ -10,7 +10,7 @@ from pathlib import Path
 import pytest
 
 from src.core.agent_events import AgentEnd, AgentStart, MessageEnd, MessageStart, RunOutcome
-from src.llm.stream import Usage
+from src.llm.contracts.stream import Usage
 from src.tui.status_bar import StatusBar
 from tests.tui.conftest import FakeClock, make_app
 

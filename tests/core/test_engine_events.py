@@ -19,7 +19,7 @@ from src.core.agent_events import (
 )
 from src.core.engine import Engine
 from src.core.plugin_host import PluginHost
-from src.llm.stream import TextDelta, ToolCallDelta, Usage
+from src.llm.contracts.stream import TextDelta, ToolCallDelta, Usage
 from src.plugins.basic_tools import BasicToolsPlugin
 from src.utils.path_policy import PathPolicy
 from tests.core.engine_support import (

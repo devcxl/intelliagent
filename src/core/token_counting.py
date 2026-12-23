@@ -10,7 +10,7 @@ import math
 import threading
 from collections.abc import Iterator, Sequence
 
-from src.llm.stream import Done, LLMClient, LLMEvent, StreamRequest, Usage
+from src.llm.contracts.stream import Done, LLMClient, LLMEvent, StreamRequest, Usage
 
 ChatMessage = dict[str, object]
 

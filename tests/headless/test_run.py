@@ -14,7 +14,7 @@ from pydantic import BaseModel
 
 from src.core.plugin_host import CapabilityDeclaration, CapabilityKind, CapabilityRegistrar, Manifest
 from src.headless.cli import _abort_on_sigint, exit_code, main
-from src.llm.stream import Done, Error, TextDelta, Usage
+from src.llm.contracts.stream import Done, Error, TextDelta, Usage
 from tests.core.engine_support import FakeLLM, text_events, tool_call_events
 
 # ============================================================================

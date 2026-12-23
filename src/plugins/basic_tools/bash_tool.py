@@ -8,8 +8,8 @@ from typing import Any
 
 from src.plugins.basic_tools.offload import OutputAccumulator
 from src.plugins.basic_tools.procs import stream_process
-from src.plugins.basic_tools.result import tool_error, tool_success
-from src.plugins.basic_tools.tool import ToolSpec
+from src.plugins.shared.result import tool_error, tool_success
+from src.plugins.shared.tool import ToolSpec
 
 DEFAULT_TIMEOUT_SECONDS = 30.0
 MAX_TIMEOUT_SECONDS = 600.0

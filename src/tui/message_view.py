@@ -16,7 +16,7 @@ from textual.widgets import Markdown, Static
 from textual.widgets.markdown import MarkdownStream
 
 from src.core.agent_events import MessageDelta
-from src.llm.stream import Error, TextDelta
+from src.llm.contracts.stream import Error, TextDelta
 
 EMPTY_MESSAGE_PLACEHOLDER = "（无内容）"
 """已收束且没有任何正文的消息占位；仅有工具调用的消息不占位。"""

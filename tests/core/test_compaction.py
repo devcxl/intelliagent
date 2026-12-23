@@ -20,7 +20,7 @@ from src.core.compaction_prompts import (
     UPDATE_SUMMARIZATION_PROMPT,
 )
 from src.core.turn_hooks import NextTurnContext, RequestContext, TurnResult
-from src.llm.stream import ChatMessage, Usage
+from src.llm.contracts.stream import ChatMessage, Usage
 from src.plugins.storage import StorageStore
 from tests.core.compaction_support import (
     assistant,

@@ -14,7 +14,7 @@ from pathlib import Path
 import pytest
 
 from src.headless.cli import main
-from src.llm.stream import Done, TextDelta, ToolCallDelta
+from src.llm.contracts.stream import Done, TextDelta, ToolCallDelta
 
 
 class SmokeLLM:

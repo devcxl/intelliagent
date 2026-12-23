@@ -7,8 +7,8 @@ from collections.abc import Mapping
 from dataclasses import dataclass
 from typing import Any
 
-from src.plugins.basic_tools.result import tool_error, tool_success
 from src.plugins.mcp.connection import McpConnection
+from src.plugins.shared.result import tool_error, tool_success
 
 
 @dataclass(frozen=True)

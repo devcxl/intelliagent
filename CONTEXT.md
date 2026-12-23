@@ -134,6 +134,8 @@ src/
 
 **核心数据流**：`TUI/Headless → Engine → LLM(ProviderClient/Adapter) → PluginHost(Capability) → Storage`
 
+包级依赖图与强制分层约束见 `docs/architecture/package-dependency-graph.md`（跨包依赖只能指向更低层，由 `tests/unit/test_package_layers.py` 校验）。
+
 ## 设计原则
 
 - **KISS/YAGNI**：不做过度设计，不写用不到的代码

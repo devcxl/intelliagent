@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from src.llm.provider_registry import ModelRegistry, ModelSettings, ProviderSettings
+from src.llm.contracts.provider_registry import ModelRegistry, ModelSettings, ProviderSettings
 
 
 def _registry() -> ModelRegistry:

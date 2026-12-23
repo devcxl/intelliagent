@@ -23,7 +23,7 @@ from src.core.plugin_host import CapabilityKind, PluginHost
 from src.core.system_prompt import build_system_prompt
 from src.core.token_counting import TokenCounter, UsageRecordingClient
 from src.core.turn_hooks import TurnHookProvider
-from src.llm.stream import LLMClient
+from src.llm.contracts.stream import LLMClient
 from src.plugins.storage import STORAGE_CAPABILITY_NAME, StorageStore
 
 

@@ -61,7 +61,7 @@ from src.core.turn_hooks import (
     TurnHookProvider,
     TurnResult,
 )
-from src.llm.stream import (
+from src.llm.contracts.stream import (
     ChatMessage,
     LLMClient,
     LLMEvent,
